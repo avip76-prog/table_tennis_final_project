@@ -1,0 +1,24 @@
+# Python / Virtual Environment
+venv/
+ENV/
+env/
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Data & Models (לא מעלים קבצי וידאו כבדים או מודלים ל-Git)
+*.mp4
+*.avi
+*.weights
+*.onnx
+
+# Environment variables & Keys
+.env
+*.pem
